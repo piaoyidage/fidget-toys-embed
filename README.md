@@ -40,16 +40,14 @@ After the compact player is released, the canonical game-only URL will be `https
     referrerpolicy="strict-origin-when-cross-origin"
     style="display:block;width:100%;height:clamp(390px,68vh,680px);border:0;border-radius:16px"
   ></iframe>
-  <p>
-    Play <a href="https://fidgettoys.online/water-ripple">Water Ripple</a>
-    on <a href="https://fidgettoys.online/">Fidget Toys</a>.
-  </p>
+  <!-- Optional source link; omit this line if you prefer the iframe alone. -->
+  <p><a href="https://fidgettoys.online/water-ripple" rel="nofollow">Play on Fidget Toys</a></p>
 </div>
 ```
 
 - Use the official game's slug in the URL and its name in the accessible iframe title.
 - Start with a height of 560px; the responsive example adjusts between 390px and 680px. Give the player the full available width on mobile. Increase the height if the game needs more vertical space.
-- Keep the visible attribution and ordinary game link outside the iframe, so users can still play if framing is unavailable.
+- The official embed builder includes an optional source link to the full game by default; uncheck it to copy just the iframe. Generated source links use `rel="nofollow"`; they remain clickable. The player retains its own visible attribution either way.
 - If your site uses a Content Security Policy, allow `https://fidgettoys.online` in the appropriate `frame-src` directive.
 
 ## Privacy and attribution
