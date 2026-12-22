@@ -6,7 +6,7 @@ The examples link to the public games on [Fidget Toys](https://fidgettoys.online
 
 ## Try the example
 
-Open `index.html` locally or serve this directory with any static web server. Choose one of four toys, then press **Load toy**. The remote iframe is only created after that click. A normal link to the game is always available if your browser or website blocks framing.
+Open `index.html` locally or serve this directory with any static web server. Choose one of 28 toys, then press **Load toy**. The remote iframe is only created after that click. A normal link to the game is always available if your browser or website blocks framing.
 
 ## Use a direct link
 
@@ -35,10 +35,51 @@ For a privacy-conscious option, use the click-to-load pattern in `index.html` in
 
 ## Free browser toys to try
 
-- [Water Ripple](https://fidgettoys.online/water-ripple) — tap and swirl a quiet pond.
-- [Fidget Spinner](https://fidgettoys.online/fidget-spinner) — flick, spin, and brake.
-- [Virtual Bubble Wrap](https://fidgettoys.online/pop-the-bubbles) — pop bubbles one at a time or swipe.
-- [Rainbow Sand Slicing](https://fidgettoys.online/rainbow-sand-slicing) — move a blade through colored sand.
+**Pop**
+
+- [Cloud Pop](https://fidgettoys.online/cloud-pop)
+- [Pop the Bubbles](https://fidgettoys.online/pop-the-bubbles)
+- [Bubble Blower](https://fidgettoys.online/bubble-blower)
+
+**Spin**
+
+- [Fidget Spinner](https://fidgettoys.online/fidget-spinner)
+- [Infinity Cube](https://fidgettoys.online/infinity-cube)
+- [Coin Flip](https://fidgettoys.online/coin-flip)
+
+**Squish**
+
+- [Jelly Pudding](https://fidgettoys.online/jelly-pudding)
+- [Cat Paw](https://fidgettoys.online/cat-paw)
+- [Slime Simulator](https://fidgettoys.online/slime-simulator)
+- [Stress Ball](https://fidgettoys.online/stress-ball)
+- [Squishy Toy](https://fidgettoys.online/squishy-toy)
+
+**Cut**
+
+- [Rainbow Sand Slicing](https://fidgettoys.online/rainbow-sand-slicing)
+- [Lawn Mowing](https://fidgettoys.online/lawn-mowing)
+- [Soap Cutting](https://fidgettoys.online/soap-cutting)
+
+**Sensory**
+
+- [Water Ripple](https://fidgettoys.online/water-ripple)
+- [Magnetic Balls](https://fidgettoys.online/magnetic-balls)
+- [Liquid Timer](https://fidgettoys.online/liquid-timer)
+- [Newton's Cradle](https://fidgettoys.online/newtons-cradle)
+- [Fluid Simulation](https://fidgettoys.online/fluid-simulation)
+- [Lava Lamp](https://fidgettoys.online/lava-lamp)
+- [Ferro](https://fidgettoys.online/ferro)
+- [Zipper](https://fidgettoys.online/zipper)
+
+**Click**
+
+- [Mechanical Keyboard](https://fidgettoys.online/mechanical-keyboard)
+- [Toggle Switch](https://fidgettoys.online/toggle-switch)
+- [Fidget Cube](https://fidgettoys.online/fidget-cube)
+- [Kalimba](https://fidgettoys.online/kalimba)
+- [Domino](https://fidgettoys.online/domino)
+- [Clicker](https://fidgettoys.online/clicker)
 
 This repository contains integration examples only; the hosted games and their assets are not included or relicensed. Use the game links respectfully and do not imply that an embedded game belongs to your own website.
 
