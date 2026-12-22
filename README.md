@@ -47,7 +47,7 @@ After the compact player is released, the canonical game-only URL will be `https
 
 - Use the official game's slug in the URL and its name in the accessible iframe title.
 - Start with a height of 560px; the responsive example adjusts between 390px and 680px. Give the player the full available width on mobile. Increase the height if the game needs more vertical space.
-- The official embed builder includes an optional source link to the full game by default; uncheck it to copy just the iframe. Generated source links use `rel="nofollow"`; they remain clickable. The player retains its own visible attribution either way.
+- The official embed builder copies only the iframe. You may manually add the optional, clickable source link shown above with `rel="nofollow"`; the player retains its own visible attribution either way.
 - If your site uses a Content Security Policy, allow `https://fidgettoys.online` in the appropriate `frame-src` directive.
 
 ## Privacy and attribution
