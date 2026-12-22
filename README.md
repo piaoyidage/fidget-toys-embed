@@ -29,26 +29,28 @@ Browse [Fidget Toys](https://fidgettoys.online/) for playable games. Basic play 
 After the compact player is released, the canonical game-only URL will be `https://fidgettoys.online/embed/<slug>`. The official embed catalog will let you select a game and copy the matching code. Until that release, use the direct link above instead of deploying the following example.
 
 ```html
-<div style="max-width:900px;margin-inline:auto">
-  <iframe
-    title="Water Ripple game on Fidget Toys"
-    src="https://fidgettoys.online/embed/water-ripple"
-    width="800"
-    height="560"
-    loading="lazy"
-    allow="fullscreen"
-    referrerpolicy="strict-origin-when-cross-origin"
-    style="display:block;width:100%;height:clamp(390px,68vh,680px);border:0;border-radius:16px"
-  ></iframe>
-  <!-- Optional source link; omit this line if you prefer the iframe alone. -->
-  <p><a href="https://fidgettoys.online/water-ripple" rel="nofollow">Play on Fidget Toys</a></p>
-</div>
+<iframe
+  src="https://fidgettoys.online/embed/water-ripple"
+  title="Water Ripple · Fidget Toys"
+  width="100%"
+  height="460"
+  style="border:0;max-width:100%;"
+  loading="lazy"
+></iframe>
 ```
 
 - Use the official game's slug in the URL and its name in the accessible iframe title.
-- Start with a height of 560px; the responsive example adjusts between 390px and 680px. Give the player the full available width on mobile. Increase the height if the game needs more vertical space.
-- The official embed builder copies only the iframe. You may manually add the optional, clickable source link shown above with `rel="nofollow"`; the player retains its own visible attribution either way.
+- The builder defaults to responsive full width and 460px height. Choose a fixed width of 320, 480, 640, or 800px if appropriate; the max-width style prevents overflow. Available height presets are 360, 460, and 600px, with custom heights from 360 to 900px.
+- The builder's fullscreen control is for inspecting the game preview only. It is not included in the copied iframe and does not require any fullscreen permission in your embed.
 - If your site uses a Content Security Policy, allow `https://fidgettoys.online` in the appropriate `frame-src` directive.
+
+### Optional manual fallback link
+
+The official builder copies only the iframe. The embedded player has its own visible attribution. You can separately add this link if you want a fallback for visitors who cannot load the iframe:
+
+```html
+<a href="https://fidgettoys.online/water-ripple" rel="nofollow">Play on Fidget Toys</a>
+```
 
 ## Privacy and attribution
 
@@ -58,6 +60,6 @@ This repository contains integration examples only. The hosted games and their a
 
 ## Local game-only preview (for development)
 
-When a developer has the separate compact player running at `http://127.0.0.1:4180`, serve this example on port 4177 as shown above and open [localhost:4177/?local=1](http://127.0.0.1:4177/?local=1). The demo then loads local `/embed/<slug>` routes, without changing the ordinary fallback links to the public game pages. Local mode is only enabled on localhost and 127.0.0.1.
+When a developer has the separate compact player running at `http://127.0.0.1:3194`, serve this example on port 4177 as shown above and open [localhost:4177/?local=1](http://127.0.0.1:4177/?local=1). The demo then loads local `/embed/<slug>` routes, without changing the ordinary fallback links to the public game pages. Local mode is only enabled on localhost and 127.0.0.1.
 
 The compact player source is not included in this repository, so a separately running player is required for this development preview.

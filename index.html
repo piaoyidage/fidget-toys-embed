@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fidget Toys Embed — click-to-load example</title>
 <style>
-:root{color-scheme:light;font:16px/1.55 system-ui,sans-serif;color:#463d38;background:#f8f5f0}*{box-sizing:border-box}main{max-width:980px;padding:16px clamp(12px,3vw,28px);margin:auto}h1{font-size:clamp(1.25rem,3vw,1.75rem);line-height:1.12;margin:8px 0}p{max-width:65ch;color:#6b625c}label{display:block;font-weight:600;margin:12px 0 5px}select,button{font:inherit;border-radius:12px;padding:12px 14px;border:1px solid #ddd0c5;background:#fff;color:#463d38}button{margin:8px 0;background:#62514a;color:white;cursor:pointer;border:0}a{color:#684d43;text-underline-offset:3px}.stage{margin-top:20px;min-height:180px;border:1px dashed #d9ccc1;border-radius:18px;display:grid;place-items:center;background:#fffaf4;text-align:center;overflow:hidden}.stage p{padding:24px}.stage iframe{width:100%;height:clamp(390px,68vh,680px);border:0;display:block}.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ad8170;outline-offset:3px}
+:root{color-scheme:light;font:16px/1.55 system-ui,sans-serif;color:#463d38;background:#f8f5f0}*{box-sizing:border-box}main{max-width:980px;padding:16px clamp(12px,3vw,28px);margin:auto}h1{font-size:clamp(1.25rem,3vw,1.75rem);line-height:1.12;margin:8px 0}p{max-width:65ch;color:#6b625c}label{display:block;font-weight:600;margin:12px 0 5px}select,button{font:inherit;border-radius:12px;padding:12px 14px;border:1px solid #ddd0c5;background:#fff;color:#463d38}button{margin:8px 0;background:#62514a;color:white;cursor:pointer;border:0}a{color:#684d43;text-underline-offset:3px}.stage{margin-top:20px;min-height:180px;border:1px dashed #d9ccc1;border-radius:18px;display:grid;place-items:center;background:#fffaf4;text-align:center;overflow:hidden}.stage p{padding:24px}.stage iframe{width:100%;height:460px;max-width:100%;border:0;display:block}.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ad8170;outline-offset:3px}
 </style>
 </head>
 <body><main>
@@ -15,11 +15,11 @@
 </main><script>
 const base = 'https://fidgettoys.online/';
 const localPreview = ['127.0.0.1','localhost'].includes(location.hostname) && new URLSearchParams(location.search).get('local') === '1';
-const embedBase = localPreview ? 'http://127.0.0.1:4180/embed/' : base;
-if (localPreview) document.querySelector('#mode').textContent = 'Local development preview: select a toy to load the compact player from port 4180.';
+const embedBase = localPreview ? 'http://127.0.0.1:3194/embed/' : base;
+if (localPreview) document.querySelector('#mode').textContent = 'Local development preview: select a toy to load the compact player from port 3194.';
 const toy = document.querySelector('#toy'), stage = document.querySelector('#stage'), external = document.querySelector('#external'), unload = document.querySelector('#unload');
 function closeToy(){stage.replaceChildren(Object.assign(document.createElement('p'),{textContent:'Ready when you are.'}));unload.hidden=true;}
 toy.addEventListener('change',()=>{external.href=base+toy.value;closeToy();});
-document.querySelector('#load').addEventListener('click',()=>{const frame=document.createElement('iframe');frame.title=toy.selectedOptions[0].textContent+' game on Fidget Toys';frame.src=embedBase+toy.value;frame.allow='fullscreen';frame.referrerPolicy='strict-origin-when-cross-origin';stage.replaceChildren(frame);unload.hidden=false;});
+document.querySelector('#load').addEventListener('click',()=>{const frame=document.createElement('iframe');frame.title=toy.selectedOptions[0].textContent+' · Fidget Toys';frame.src=embedBase+toy.value;frame.width='100%';frame.height='460';frame.loading='lazy';stage.replaceChildren(frame);unload.hidden=false;});
 unload.addEventListener('click',closeToy);
 </script></body></html>
