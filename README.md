@@ -2,7 +2,7 @@
 
 A dependency-free integration example for adding a little browser-playable fidget toy to a website, classroom resource, personal start page, or break-time dashboard.
 
-**Current status:** [Fidget Toys](https://fidgettoys.online/) game pages are publicly available. The dedicated, game-only embed player and official embed catalog at `https://fidgettoys.online/embed` are still in development. The live game pages and ordinary links work independently of that release.
+**Try it live:** [Fidget Toys Embed](https://fidgettoys.online/embed) lets you choose a game, preview it, and copy its responsive iframe code. The game-only players are hosted by [Fidget Toys](https://fidgettoys.online/).
 
 ## Try the example
 
@@ -12,7 +12,7 @@ Open `index.html` in a browser, or serve the directory with a static web server:
 python3 -m http.server 4177 --bind 127.0.0.1
 ```
 
-Open [localhost:4177](http://127.0.0.1:4177/). Pick a toy and press **Load toy**. In public mode the example attempts to frame the full live game page; your browser or site may restrict framing. **Open full game** always provides a direct link. The dropdown is a snapshot of the current games for this local demo, not a separately maintained official catalog.
+Open [localhost:4177](http://127.0.0.1:4177/). Pick a toy and press **Load toy**. The demo loads the live, game-only embed player; your browser or site may restrict framing. **Open full game** always provides a direct link. The dropdown is a snapshot of the current games for this local demo, not a separately maintained official catalog.
 
 ## Integrate today with a link
 
@@ -24,9 +24,9 @@ Open [localhost:4177](http://127.0.0.1:4177/). Pick a toy and press **Load toy**
 
 Browse [Fidget Toys](https://fidgettoys.online/) for playable games. Basic play does not require a download or account.
 
-## Responsive embed (planned, not yet live)
+## Responsive embed
 
-After the compact player is released, the canonical game-only URL will be `https://fidgettoys.online/embed/<slug>`. The official embed catalog will let you select a game and copy the matching code. Until that release, use the direct link above instead of deploying the following example.
+Choose a game in the [official embed catalog](https://fidgettoys.online/embed) and copy its code. Each game-only player has a URL of the form `https://fidgettoys.online/embed/<slug>`. For example:
 
 ```html
 <iframe
